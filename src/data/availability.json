@@ -1,0 +1,78 @@
+{
+  "lastUpdated": "2026-12-05",
+  "liveProviderSource": "The Movie Database (TMDB) / JustWatch Watch Providers API",
+  "fallbackGuideName": "JustWatch",
+  "fallbackNote": "Streaming, rental, and purchase rights vary by country and change frequently. Without a live TMDB API key configured on the server, we never invent provider badges—instead, every movie links directly to your selected region's JustWatch availability guide and legal storefront search.",
+  "regions": [
+    {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "justWatchSlug": "us",
+      "amazonDomain": "https://www.amazon.com/s?i=instant-video&k="
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "justWatchSlug": "uk",
+      "amazonDomain": "https://www.amazon.co.uk/s?i=instant-video&k="
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "justWatchSlug": "ca",
+      "amazonDomain": "https://www.amazon.ca/s?i=instant-video&k="
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "justWatchSlug": "au",
+      "amazonDomain": "https://www.amazon.com.au/s?i=instant-video&k="
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "flag": "🇮🇳",
+      "justWatchSlug": "in",
+      "amazonDomain": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase="
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "justWatchSlug": "de",
+      "amazonDomain": "https://www.amazon.de/s?i=instant-video&k="
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "flag": "🇫🇷",
+      "justWatchSlug": "fr",
+      "amazonDomain": "https://www.amazon.fr/s?i=instant-video&k="
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "justWatchSlug": "jp",
+      "amazonDomain": "https://www.amazon.co.jp/s?i=instant-video&k="
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "justWatchSlug": "br",
+      "amazonDomain": "https://www.amazon.com.br/s?i=instant-video&k="
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "flag": "🇲🇽",
+      "justWatchSlug": "mx",
+      "amazonDomain": "https://www.amazon.com.mx/s?i=instant-video&k="
+    }
+  ]
+}

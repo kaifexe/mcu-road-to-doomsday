@@ -1,0 +1,209 @@
+{
+  "sourceName": "IMDb",
+  "sourceUrl": "https://www.imdb.com",
+  "scale": 10,
+  "lastUpdated": "2026-12-05",
+  "methodologyNote": "Primary user ratings sourced consistently from IMDb (out of 10). Approximate user vote counts are shown only where verified; upcoming releases have no rating until theatrical release.",
+  "ratings": {
+    "iron-man": {
+      "score": 7.9,
+      "voteCountLabel": "~1.06M votes",
+      "imdbUrl": "https://www.imdb.com/title/tt0371746/"
+    },
+    "the-incredible-hulk": {
+      "score": 6.6,
+      "voteCountLabel": "~496K votes",
+      "imdbUrl": "https://www.imdb.com/title/tt0800080/"
+    },
+    "iron-man-2": {
+      "score": 6.9,
+      "voteCountLabel": "~820K votes",
+      "imdbUrl": "https://www.imdb.com/title/tt1228705/"
+    },
+    "thor": {
+      "score": 7.0,
+      "voteCountLabel": "~852K votes",
+      "imdbUrl": "https://www.imdb.com/title/tt0800369/"
+    },
+    "captain-america-the-first-avenger": {
+      "score": 6.9,
+      "voteCountLabel": "~848K votes",
+      "imdbUrl": "https://www.imdb.com/title/tt0458339/"
+    },
+    "the-avengers": {
+      "score": 8.0,
+      "voteCountLabel": "~1.39M votes",
+      "imdbUrl": "https://www.imdb.com/title/tt0848228/"
+    },
+    "iron-man-3": {
+      "score": 7.1,
+      "voteCountLabel": "~850K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt1300854/"
+    },
+    "thor-the-dark-world": {
+      "score": 6.8,
+      "voteCountLabel": "~690K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt1981115/"
+    },
+    "captain-america-the-winter-soldier": {
+      "score": 7.8,
+      "voteCountLabel": "~900K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt1843866/"
+    },
+    "guardians-of-the-galaxy": {
+      "score": 8.0,
+      "voteCountLabel": "~1.20M+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt2015381/"
+    },
+    "avengers-age-of-ultron": {
+      "score": 7.3,
+      "voteCountLabel": "~880K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt2395427/"
+    },
+    "ant-man": {
+      "score": 7.2,
+      "voteCountLabel": "~800K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt0478970/"
+    },
+    "captain-america-civil-war": {
+      "score": 7.8,
+      "voteCountLabel": "~960K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt3498820/"
+    },
+    "doctor-strange": {
+      "score": 7.5,
+      "voteCountLabel": "~780K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt1211837/"
+    },
+    "guardians-of-the-galaxy-vol-2": {
+      "score": 7.6,
+      "voteCountLabel": "~740K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt3896198/"
+    },
+    "spider-man-homecoming": {
+      "score": 7.4,
+      "voteCountLabel": "~850K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt2250912/"
+    },
+    "thor-ragnarok": {
+      "score": 7.9,
+      "voteCountLabel": "~830K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt3501632/"
+    },
+    "black-panther": {
+      "score": 7.3,
+      "voteCountLabel": "~800K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt1825683/"
+    },
+    "avengers-infinity-war": {
+      "score": 8.4,
+      "voteCountLabel": "~1.15M votes",
+      "imdbUrl": "https://www.imdb.com/title/tt4154756/"
+    },
+    "ant-man-and-the-wasp": {
+      "score": 7.0,
+      "voteCountLabel": "~450K votes",
+      "imdbUrl": "https://www.imdb.com/title/tt5093026/"
+    },
+    "captain-marvel": {
+      "score": 6.8,
+      "voteCountLabel": "~600K votes",
+      "imdbUrl": "https://www.imdb.com/title/tt4154664/"
+    },
+    "avengers-endgame": {
+      "score": 8.4,
+      "voteCountLabel": "~1.25M votes",
+      "imdbUrl": "https://www.imdb.com/title/tt4154796/"
+    },
+    "spider-man-far-from-home": {
+      "score": 7.4,
+      "voteCountLabel": "~700K votes",
+      "imdbUrl": "https://www.imdb.com/title/tt6320628/"
+    },
+    "black-widow": {
+      "score": 6.6,
+      "voteCountLabel": "~510K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt3480822/"
+    },
+    "shang-chi-and-the-legend-of-the-ten-rings": {
+      "score": 7.3,
+      "voteCountLabel": "~430K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt9376612/"
+    },
+    "eternals": {
+      "score": 6.3,
+      "voteCountLabel": "~380K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt9032400/"
+    },
+    "spider-man-no-way-home": {
+      "score": 8.2,
+      "voteCountLabel": "~890K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt10872600/"
+    },
+    "doctor-strange-in-the-multiverse-of-madness": {
+      "score": 6.9,
+      "voteCountLabel": "~500K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt9419884/"
+    },
+    "thor-love-and-thunder": {
+      "score": 6.2,
+      "voteCountLabel": "~480K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt10648342/"
+    },
+    "black-panther-wakanda-forever": {
+      "score": 6.7,
+      "voteCountLabel": "~407K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt9114286/"
+    },
+    "ant-man-and-the-wasp-quantumania": {
+      "score": 6.1,
+      "voteCountLabel": "~230K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt10954900/"
+    },
+    "guardians-of-the-galaxy-vol-3": {
+      "score": 7.9,
+      "voteCountLabel": "~450K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt6791350/"
+    },
+    "the-marvels": {
+      "score": 5.5,
+      "voteCountLabel": "~173K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt10676048/"
+    },
+    "deadpool-and-wolverine": {
+      "score": 7.5,
+      "voteCountLabel": "~600K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt6263850/"
+    },
+    "captain-america-brave-new-world": {
+      "score": 5.6,
+      "voteCountLabel": null,
+      "imdbUrl": "https://www.imdb.com/title/tt14513804/"
+    },
+    "thunderbolts": {
+      "score": 7.1,
+      "voteCountLabel": null,
+      "imdbUrl": "https://www.imdb.com/title/tt20969586/"
+    },
+    "the-fantastic-four-first-steps": {
+      "score": 6.8,
+      "voteCountLabel": "~300K+ votes",
+      "imdbUrl": "https://www.imdb.com/title/tt10676052/"
+    },
+    "spider-man-brand-new-day": {
+      "score": 7.8,
+      "voteCountLabel": null,
+      "imdbUrl": "https://www.imdb.com/title/tt22084616/"
+    },
+    "avengers-doomsday": {
+      "score": null,
+      "voteCountLabel": null,
+      "imdbUrl": "https://www.imdb.com/title/tt21357150/"
+    },
+    "avengers-secret-wars": {
+      "score": null,
+      "voteCountLabel": null,
+      "imdbUrl": "https://www.imdb.com/title/tt21361444/"
+    }
+  }
+}

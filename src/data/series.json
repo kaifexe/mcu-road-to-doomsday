@@ -1,0 +1,56 @@
+{
+  "sectionTitle": "Optional Series & Multiverse Extras",
+  "disclaimer": "MCU: Road to Doomsday keeps the main timeline strictly focused on feature films. These optional Disney+ series and legacy multiverse films provide deeper context for Avengers: Doomsday.",
+  "items": [
+    {
+      "id": "loki",
+      "title": "Loki (Seasons 1 & 2)",
+      "type": "Disney+ Series",
+      "years": "2021–2023",
+      "episodes": "12 episodes",
+      "doomsdayPriority": "Directors' Essential",
+      "whyItMatters": "Named alongside Avengers: Endgame by the Russo Brothers as essential Doomsday prep: introduces the TVA, branching timelines, and Loki's ultimate role holding the multiverse together.",
+      "justWatchQuery": "Loki"
+    },
+    {
+      "id": "wandavision",
+      "title": "WandaVision",
+      "type": "Disney+ Series",
+      "years": "2021",
+      "episodes": "9 episodes",
+      "doomsdayPriority": "Recommended",
+      "whyItMatters": "Directly sets up Doctor Strange in the Multiverse of Madness and introduces adult Monica Rambeau before The Marvels.",
+      "justWatchQuery": "WandaVision"
+    },
+    {
+      "id": "falcon-and-winter-soldier",
+      "title": "The Falcon and the Winter Soldier",
+      "type": "Disney+ Series",
+      "years": "2021",
+      "episodes": "6 episodes",
+      "doomsdayPriority": "Recommended",
+      "whyItMatters": "Bridges Endgame into Captain America: Brave New World and Thunderbolts*, introducing John Walker (U.S. Agent) and Valentina Allegra de Fontaine.",
+      "justWatchQuery": "The Falcon and the Winter Soldier"
+    },
+    {
+      "id": "hawkeye",
+      "title": "Hawkeye",
+      "type": "Disney+ Series",
+      "years": "2021",
+      "episodes": "6 episodes",
+      "doomsdayPriority": "Optional",
+      "whyItMatters": "Follows Yelena Belova post-Black Widow and introduces Kate Bishop (both confirmed for Doomsday's wider cast).",
+      "justWatchQuery": "Hawkeye"
+    },
+    {
+      "id": "x-men-2000",
+      "title": "X-Men (2000) & X2: X-Men United (2003)",
+      "type": "Legacy Fox Multiverse Films",
+      "years": "2000–2003",
+      "episodes": "2 films",
+      "doomsdayPriority": "Marvel Watchlist",
+      "whyItMatters": "Included on Marvel's 15-title Doomsday watchlist because Patrick Stewart (Professor X), Ian McKellen (Magneto), James Marsden (Cyclops), Alan Cumming (Nightcrawler), and Rebecca Romijn (Mystique) return.",
+      "justWatchQuery": "X-Men"
+    }
+  ]
+}

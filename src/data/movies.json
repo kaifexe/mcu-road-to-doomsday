@@ -1,0 +1,1474 @@
+{
+  "metadata": {
+    "title": "MCU: Road to Doomsday — Filmography Dataset",
+    "lastUpdated": "2026-12-05",
+    "scope": "Marvel Studios MCU feature films (Iron Man 2008 through Spider-Man: Brand New Day 2026) plus upcoming Avengers slate",
+    "sources": [
+      {
+        "name": "Marvel.com / Disney+ Official MCU Timeline",
+        "url": "https://www.marvel.com/articles/movies/mcu-timeline-order-disney-plus"
+      },
+      {
+        "name": "Wikipedia — List of Marvel Cinematic Universe films",
+        "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+      }
+    ]
+  },
+  "movies": [
+    {
+      "id": "iron-man",
+      "slug": "iron-man",
+      "title": "Iron Man",
+      "status": "released",
+      "releaseDate": "2008-05-02",
+      "releaseYear": 2008,
+      "phase": 1,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 1,
+      "storyOrder": 3,
+      "storyEra": "2008",
+      "runtimeMinutes": 126,
+      "director": "Jon Favreau",
+      "distributor": "Marvel Studios / Paramount",
+      "imdbId": "tt0371746",
+      "tmdbId": 1726,
+      "synopsis": "After surviving a kidnapping in Afghanistan, billionaire weapons manufacturer Tony Stark builds a powered suit of armor and reinvents himself as the armored hero Iron Man.",
+      "keyCharacters": [
+        { "name": "Tony Stark / Iron Man", "actor": "Robert Downey Jr." },
+        { "name": "Pepper Potts", "actor": "Gwyneth Paltrow" },
+        { "name": "James Rhodes", "actor": "Terrence Howard" },
+        { "name": "Obadiah Stane", "actor": "Jeff Bridges" },
+        { "name": "Nick Fury", "actor": "Samuel L. Jackson" }
+      ],
+      "posterTheme": {
+        "primary": "#991b1b",
+        "secondary": "#f59e0b",
+        "accent": "#38bdf8",
+        "motif": "reactor"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Launches the entire MCU and introduces Tony Stark, whose legacy and likeness carry massive emotional weight with Robert Downey Jr. cast as Doctor Doom.",
+        "connections": ["Tony Stark's origin", "S.H.I.E.L.D. / Avengers Initiative"]
+      }
+    },
+    {
+      "id": "the-incredible-hulk",
+      "slug": "the-incredible-hulk",
+      "title": "The Incredible Hulk",
+      "status": "released",
+      "releaseDate": "2008-06-13",
+      "releaseYear": 2008,
+      "phase": 1,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 2,
+      "storyOrder": 5,
+      "storyEra": "2011 (Fury's Big Week)",
+      "runtimeMinutes": 112,
+      "director": "Louis Leterrier",
+      "distributor": "Universal Pictures / Marvel Studios",
+      "imdbId": "tt0800080",
+      "tmdbId": 1724,
+      "synopsis": "On the run from the U.S. military after a gamma radiation experiment goes wrong, scientist Bruce Banner searches for a cure while facing a monstrous new adversary.",
+      "keyCharacters": [
+        { "name": "Bruce Banner / Hulk", "actor": "Edward Norton" },
+        { "name": "Betty Ross", "actor": "Liv Tyler" },
+        { "name": "Emil Blonsky / Abomination", "actor": "Tim Roth" },
+        { "name": "Thaddeus Ross", "actor": "William Hurt" }
+      ],
+      "posterTheme": {
+        "primary": "#14532d",
+        "secondary": "#84cc16",
+        "accent": "#22c55e",
+        "motif": "gamma"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Establishes Bruce Banner's gamma origin and General Ross, a storyline later picked up directly in Captain America: Brave New World.",
+        "connections": ["Bruce Banner / Hulk", "Thaddeus Ross & Samuel Sterns"]
+      }
+    },
+    {
+      "id": "iron-man-2",
+      "slug": "iron-man-2",
+      "title": "Iron Man 2",
+      "status": "released",
+      "releaseDate": "2010-05-07",
+      "releaseYear": 2010,
+      "phase": 1,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 3,
+      "storyOrder": 4,
+      "storyEra": "2011 (Fury's Big Week)",
+      "runtimeMinutes": 124,
+      "director": "Jon Favreau",
+      "distributor": "Marvel Studios / Paramount",
+      "imdbId": "tt1228705",
+      "tmdbId": 10138,
+      "synopsis": "With the world aware he is Iron Man, Tony Stark faces pressure to hand over his armor while confronting a vengeful rival engineer and declining health.",
+      "keyCharacters": [
+        { "name": "Tony Stark / Iron Man", "actor": "Robert Downey Jr." },
+        { "name": "Natasha Romanoff / Black Widow", "actor": "Scarlett Johansson" },
+        { "name": "James Rhodes / War Machine", "actor": "Don Cheadle" },
+        { "name": "Nick Fury", "actor": "Samuel L. Jackson" },
+        { "name": "Ivan Vanko", "actor": "Mickey Rourke" }
+      ],
+      "posterTheme": {
+        "primary": "#7f1d1d",
+        "secondary": "#eab308",
+        "accent": "#60a5fa",
+        "motif": "armor"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Introduces Black Widow and deepens S.H.I.E.L.D.'s recruitment of the original Avengers roster.",
+        "connections": ["Natasha Romanoff debut", "War Machine"]
+      }
+    },
+    {
+      "id": "thor",
+      "slug": "thor",
+      "title": "Thor",
+      "status": "released",
+      "releaseDate": "2011-05-06",
+      "releaseYear": 2011,
+      "phase": 1,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 4,
+      "storyOrder": 6,
+      "storyEra": "2011 (Fury's Big Week)",
+      "runtimeMinutes": 115,
+      "director": "Kenneth Branagh",
+      "distributor": "Marvel Studios / Paramount",
+      "imdbId": "tt0800369",
+      "tmdbId": 10195,
+      "synopsis": "Exiled from Asgard to Earth without his powers, the arrogant warrior Thor must learn humility when his scheming brother Loki threatens both worlds.",
+      "keyCharacters": [
+        { "name": "Thor", "actor": "Chris Hemsworth" },
+        { "name": "Loki", "actor": "Tom Hiddleston" },
+        { "name": "Jane Foster", "actor": "Natalie Portman" },
+        { "name": "Odin", "actor": "Anthony Hopkins" },
+        { "name": "Clint Barton / Hawkeye", "actor": "Jeremy Renner" }
+      ],
+      "posterTheme": {
+        "primary": "#1e3a8a",
+        "secondary": "#38bdf8",
+        "accent": "#f59e0b",
+        "motif": "lightning"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Introduces both Thor and Loki—two cornerstone figures returning in Avengers: Doomsday.",
+        "connections": ["Thor & Asgard", "Loki's origins"]
+      }
+    },
+    {
+      "id": "captain-america-the-first-avenger",
+      "slug": "captain-america-the-first-avenger",
+      "title": "Captain America: The First Avenger",
+      "status": "released",
+      "releaseDate": "2011-07-22",
+      "releaseYear": 2011,
+      "phase": 1,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 5,
+      "storyOrder": 1,
+      "storyEra": "1942–1945",
+      "runtimeMinutes": 124,
+      "director": "Joe Johnston",
+      "distributor": "Marvel Studios / Paramount",
+      "imdbId": "tt0458339",
+      "tmdbId": 1771,
+      "synopsis": "During World War II, frail volunteer Steve Rogers undergoes an experimental Super Soldier procedure and battles Hydra's Red Skull as Captain America.",
+      "keyCharacters": [
+        { "name": "Steve Rogers / Captain America", "actor": "Chris Evans" },
+        { "name": "Peggy Carter", "actor": "Hayley Atwell" },
+        { "name": "Bucky Barnes", "actor": "Sebastian Stan" },
+        { "name": "Red Skull", "actor": "Hugo Weaving" }
+      ],
+      "posterTheme": {
+        "primary": "#1e40af",
+        "secondary": "#dc2626",
+        "accent": "#93c5fd",
+        "motif": "shield"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 1,
+        "reason": "Highlighted on Marvel's official Doomsday prep list: establishes Steve Rogers, Peggy Carter, Bucky Barnes, and the Tesseract—all directly tied to returning cast and time-branch threads in Doomsday.",
+        "connections": ["Steve Rogers & Peggy Carter", "Bucky Barnes", "Tesseract"]
+      }
+    },
+    {
+      "id": "the-avengers",
+      "slug": "the-avengers",
+      "title": "The Avengers",
+      "status": "released",
+      "releaseDate": "2012-05-04",
+      "releaseYear": 2012,
+      "phase": 1,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 6,
+      "storyOrder": 7,
+      "storyEra": "2012",
+      "runtimeMinutes": 143,
+      "director": "Joss Whedon",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt0848228",
+      "tmdbId": 24428,
+      "synopsis": "When Loki threatens Earth with an alien invasion, Nick Fury assembles Iron Man, Captain America, Thor, Hulk, Black Widow, and Hawkeye into a reluctant team.",
+      "keyCharacters": [
+        { "name": "Tony Stark / Iron Man", "actor": "Robert Downey Jr." },
+        { "name": "Steve Rogers / Captain America", "actor": "Chris Evans" },
+        { "name": "Thor", "actor": "Chris Hemsworth" },
+        { "name": "Bruce Banner / Hulk", "actor": "Mark Ruffalo" },
+        { "name": "Loki", "actor": "Tom Hiddleston" },
+        { "name": "Natasha Romanoff / Black Widow", "actor": "Scarlett Johansson" }
+      ],
+      "posterTheme": {
+        "primary": "#0f172a",
+        "secondary": "#10b981",
+        "accent": "#38bdf8",
+        "motif": "avengers"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 2,
+        "reason": "On Marvel's official Doomsday watchlist: establishes the Avengers team blueprint and Loki's New York invasion, whose branching timeline later spawns the multiverse TVA story.",
+        "connections": ["Original Avengers assembly", "Loki's 2012 divergence"]
+      }
+    },
+    {
+      "id": "iron-man-3",
+      "slug": "iron-man-3",
+      "title": "Iron Man 3",
+      "status": "released",
+      "releaseDate": "2013-05-03",
+      "releaseYear": 2013,
+      "phase": 2,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 7,
+      "storyOrder": 9,
+      "storyEra": "2012–2013",
+      "runtimeMinutes": 130,
+      "director": "Shane Black",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt1300854",
+      "tmdbId": 68721,
+      "synopsis": "Haunted by the Battle of New York, Tony Stark faces a devastating terror campaign orchestrated by the shadowy Mandarin that strips him of his suits and home.",
+      "keyCharacters": [
+        { "name": "Tony Stark / Iron Man", "actor": "Robert Downey Jr." },
+        { "name": "Pepper Potts", "actor": "Gwyneth Paltrow" },
+        { "name": "James Rhodes", "actor": "Don Cheadle" },
+        { "name": "Aldrich Killian", "actor": "Guy Pearce" }
+      ],
+      "posterTheme": {
+        "primary": "#991b1b",
+        "secondary": "#fbbf24",
+        "accent": "#f97316",
+        "motif": "reactor"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Explores Tony Stark's post-Avengers anxiety and introduces the Ten Rings lore later revisited in Shang-Chi.",
+        "connections": ["Ten Rings lore", "Tony Stark character arc"]
+      }
+    },
+    {
+      "id": "thor-the-dark-world",
+      "slug": "thor-the-dark-world",
+      "title": "Thor: The Dark World",
+      "status": "released",
+      "releaseDate": "2013-11-08",
+      "releaseYear": 2013,
+      "phase": 2,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 8,
+      "storyOrder": 8,
+      "storyEra": "2013",
+      "runtimeMinutes": 112,
+      "director": "Alan Taylor",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt1981115",
+      "tmdbId": 76338,
+      "synopsis": "When an ancient cosmic weapon called the Aether awakens, Thor is forced to ally with his imprisoned brother Loki to stop Malekith from plunging the Nine Realms into darkness.",
+      "keyCharacters": [
+        { "name": "Thor", "actor": "Chris Hemsworth" },
+        { "name": "Loki", "actor": "Tom Hiddleston" },
+        { "name": "Jane Foster", "actor": "Natalie Portman" },
+        { "name": "Malekith", "actor": "Christopher Eccleston" }
+      ],
+      "posterTheme": {
+        "primary": "#3b0764",
+        "secondary": "#ef4444",
+        "accent": "#a855f7",
+        "motif": "cosmos"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Introduces the Reality Stone (Aether) and deepens Thor and Loki's brotherly bond.",
+        "connections": ["Reality Stone", "Thor & Loki"]
+      }
+    },
+    {
+      "id": "captain-america-the-winter-soldier",
+      "slug": "captain-america-the-winter-soldier",
+      "title": "Captain America: The Winter Soldier",
+      "status": "released",
+      "releaseDate": "2014-04-04",
+      "releaseYear": 2014,
+      "phase": 2,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 9,
+      "storyOrder": 10,
+      "storyEra": "2014",
+      "runtimeMinutes": 136,
+      "director": "Anthony & Joe Russo",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt1843866",
+      "tmdbId": 100402,
+      "synopsis": "Adjusting to modern Washington, Steve Rogers uncovers a deep conspiracy inside S.H.I.E.L.D. while confronting a lethal ghost assassin from his past.",
+      "keyCharacters": [
+        { "name": "Steve Rogers / Captain America", "actor": "Chris Evans" },
+        { "name": "Natasha Romanoff / Black Widow", "actor": "Scarlett Johansson" },
+        { "name": "Sam Wilson / Falcon", "actor": "Anthony Mackie" },
+        { "name": "Bucky Barnes / Winter Soldier", "actor": "Sebastian Stan" }
+      ],
+      "posterTheme": {
+        "primary": "#0f172a",
+        "secondary": "#64748b",
+        "accent": "#38bdf8",
+        "motif": "shield"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Directed by Doomsday helmers Anthony and Joe Russo; introduces Sam Wilson (future Captain America) and brings Bucky Barnes back into focus.",
+        "connections": ["Sam Wilson debut", "Bucky Barnes as Winter Soldier", "Russo Brothers style"]
+      }
+    },
+    {
+      "id": "guardians-of-the-galaxy",
+      "slug": "guardians-of-the-galaxy",
+      "title": "Guardians of the Galaxy",
+      "status": "released",
+      "releaseDate": "2014-08-01",
+      "releaseYear": 2014,
+      "phase": 2,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 10,
+      "storyOrder": 11,
+      "storyEra": "2014",
+      "runtimeMinutes": 122,
+      "director": "James Gunn",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt2015381",
+      "tmdbId": 118340,
+      "synopsis": "An outlaw scavenger and a band of cosmic misfits—Gamora, Drax, Rocket, and Groot—must unite to keep a devastating Infinity Stone out of a fanatic warlord's hands.",
+      "keyCharacters": [
+        { "name": "Peter Quill / Star-Lord", "actor": "Chris Pratt" },
+        { "name": "Gamora", "actor": "Zoe Saldaña" },
+        { "name": "Rocket", "actor": "Bradley Cooper" },
+        { "name": "Groot", "actor": "Vin Diesel" },
+        { "name": "Drax", "actor": "Dave Bautista" }
+      ],
+      "posterTheme": {
+        "primary": "#581c87",
+        "secondary": "#ec4899",
+        "accent": "#fbbf24",
+        "motif": "cosmos"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Expands the cosmic MCU and explains the Power Stone and Thanos' wider threat.",
+        "connections": ["Cosmic MCU", "Infinity Stones lore"]
+      }
+    },
+    {
+      "id": "avengers-age-of-ultron",
+      "slug": "avengers-age-of-ultron",
+      "title": "Avengers: Age of Ultron",
+      "status": "released",
+      "releaseDate": "2015-05-01",
+      "releaseYear": 2015,
+      "phase": 2,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 11,
+      "storyOrder": 13,
+      "storyEra": "2015",
+      "runtimeMinutes": 141,
+      "director": "Joss Whedon",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt2395427",
+      "tmdbId": 99861,
+      "synopsis": "When Tony Stark's peacekeeping AI Ultron concludes humanity itself is the threat, the Avengers battle across the globe and forge new allies including Wanda Maximoff and Vision.",
+      "keyCharacters": [
+        { "name": "Tony Stark / Iron Man", "actor": "Robert Downey Jr." },
+        { "name": "Steve Rogers / Captain America", "actor": "Chris Evans" },
+        { "name": "Wanda Maximoff", "actor": "Elizabeth Olsen" },
+        { "name": "Vision", "actor": "Paul Bettany" },
+        { "name": "Ultron", "actor": "James Spader" }
+      ],
+      "posterTheme": {
+        "primary": "#1f2937",
+        "secondary": "#ef4444",
+        "accent": "#10b981",
+        "motif": "avengers"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Introduces Wanda Maximoff, Wakandan vibranium's global role, and Tony Stark's catastrophic fear of an existential cosmic threat.",
+        "connections": ["Wanda Maximoff debut", "Sokovia & Wakanda"]
+      }
+    },
+    {
+      "id": "ant-man",
+      "slug": "ant-man",
+      "title": "Ant-Man",
+      "status": "released",
+      "releaseDate": "2015-07-17",
+      "releaseYear": 2015,
+      "phase": 2,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 12,
+      "storyOrder": 14,
+      "storyEra": "2015",
+      "runtimeMinutes": 117,
+      "director": "Peyton Reed",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt0478970",
+      "tmdbId": 102899,
+      "synopsis": "Master thief Scott Lang teams up with mentor Hank Pym to pull off a shrinking-suit heist and keep Pym Particles away from militarized rivals.",
+      "keyCharacters": [
+        { "name": "Scott Lang / Ant-Man", "actor": "Paul Rudd" },
+        { "name": "Hope van Dyne", "actor": "Evangeline Lilly" },
+        { "name": "Hank Pym", "actor": "Michael Douglas" },
+        { "name": "Cassie Lang", "actor": "Abby Ryder Fortson" }
+      ],
+      "posterTheme": {
+        "primary": "#3f1d28",
+        "secondary": "#ef4444",
+        "accent": "#22d3ee",
+        "motif": "quantum"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Introduces Scott Lang (confirmed in Doomsday) and the Quantum Realm, which later unlocks multiversal time travel.",
+        "connections": ["Scott Lang debut", "Quantum Realm"]
+      }
+    },
+    {
+      "id": "captain-america-civil-war",
+      "slug": "captain-america-civil-war",
+      "title": "Captain America: Civil War",
+      "status": "released",
+      "releaseDate": "2016-05-06",
+      "releaseYear": 2016,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 13,
+      "storyOrder": 15,
+      "storyEra": "2016",
+      "runtimeMinutes": 147,
+      "director": "Anthony & Joe Russo",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt3498820",
+      "tmdbId": 271110,
+      "synopsis": "Political oversight divides the Avengers into rival camps led by Steve Rogers and Tony Stark, fracturing the team just as new heroes T'Challa and Peter Parker enter the fray.",
+      "keyCharacters": [
+        { "name": "Steve Rogers / Captain America", "actor": "Chris Evans" },
+        { "name": "Tony Stark / Iron Man", "actor": "Robert Downey Jr." },
+        { "name": "T'Challa / Black Panther", "actor": "Chadwick Boseman" },
+        { "name": "Peter Parker / Spider-Man", "actor": "Tom Holland" },
+        { "name": "Bucky Barnes", "actor": "Sebastian Stan" }
+      ],
+      "posterTheme": {
+        "primary": "#1e293b",
+        "secondary": "#ef4444",
+        "accent": "#3b82f6",
+        "motif": "shield"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Introduces MCU Spider-Man and Black Panther while showcasing Russo Brothers ensemble storytelling at peak tension.",
+        "connections": ["Spider-Man & Wakanda debuts", "Avengers fracture"]
+      }
+    },
+    {
+      "id": "doctor-strange",
+      "slug": "doctor-strange",
+      "title": "Doctor Strange",
+      "status": "released",
+      "releaseDate": "2016-11-04",
+      "releaseYear": 2016,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 14,
+      "storyOrder": 19,
+      "storyEra": "2016–2017",
+      "runtimeMinutes": 115,
+      "director": "Scott Derrickson",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt1211837",
+      "tmdbId": 284052,
+      "synopsis": "After a car crash ends his surgical career, arrogant neurosurgeon Stephen Strange travels to Kamar-Taj and learns mystic arts that guard reality against dimensional threats.",
+      "keyCharacters": [
+        { "name": "Stephen Strange / Doctor Strange", "actor": "Benedict Cumberbatch" },
+        { "name": "The Ancient One", "actor": "Tilda Swinton" },
+        { "name": "Wong", "actor": "Benedict Wong" },
+        { "name": "Karl Mordo", "actor": "Chiwetel Ejiofor" }
+      ],
+      "posterTheme": {
+        "primary": "#064e3b",
+        "secondary": "#f59e0b",
+        "accent": "#34d399",
+        "motif": "arcane"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Introduces the mystic multiverse, Kamar-Taj, and Doctor Strange's stewardship of the Time Stone.",
+        "connections": ["Mystic Arts & Multiverse", "Doctor Strange & Wong"]
+      }
+    },
+    {
+      "id": "guardians-of-the-galaxy-vol-2",
+      "slug": "guardians-of-the-galaxy-vol-2",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "status": "released",
+      "releaseDate": "2017-05-05",
+      "releaseYear": 2017,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 15,
+      "storyOrder": 12,
+      "storyEra": "2014",
+      "runtimeMinutes": 136,
+      "director": "James Gunn",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt3896198",
+      "tmdbId": 283995,
+      "synopsis": "As the Guardians take jobs across the galaxy, Peter Quill meets his mysterious Celestial father Ego while family tensions threaten to tear the crew apart.",
+      "keyCharacters": [
+        { "name": "Peter Quill / Star-Lord", "actor": "Chris Pratt" },
+        { "name": "Gamora", "actor": "Zoe Saldaña" },
+        { "name": "Nebula", "actor": "Karen Gillan" },
+        { "name": "Mantis", "actor": "Pom Klementieff" },
+        { "name": "Ego", "actor": "Kurt Russell" }
+      ],
+      "posterTheme": {
+        "primary": "#4c1d95",
+        "secondary": "#f43f5e",
+        "accent": "#38bdf8",
+        "motif": "cosmos"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Deepens Nebula and Mantis' character arcs ahead of Infinity War.",
+        "connections": ["Mantis debut", "Nebula & Gamora"]
+      }
+    },
+    {
+      "id": "spider-man-homecoming",
+      "slug": "spider-man-homecoming",
+      "title": "Spider-Man: Homecoming",
+      "status": "released",
+      "releaseDate": "2017-07-07",
+      "releaseYear": 2017,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 16,
+      "storyOrder": 18,
+      "storyEra": "2016",
+      "runtimeMinutes": 133,
+      "director": "Jon Watts",
+      "distributor": "Sony Pictures / Marvel Studios",
+      "imdbId": "tt2250912",
+      "tmdbId": 315635,
+      "synopsis": "Eager to prove himself beyond friendly neighborhood patrols, teenager Peter Parker investigates a black-market Chitauri weapons ring led by the Vulture.",
+      "keyCharacters": [
+        { "name": "Peter Parker / Spider-Man", "actor": "Tom Holland" },
+        { "name": "Adrian Toomes / Vulture", "actor": "Michael Keaton" },
+        { "name": "Tony Stark / Iron Man", "actor": "Robert Downey Jr." },
+        { "name": "Michelle 'MJ' Jones", "actor": "Zendaya" }
+      ],
+      "posterTheme": {
+        "primary": "#991b1b",
+        "secondary": "#2563eb",
+        "accent": "#f8fafc",
+        "motif": "web"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Sets up Peter Parker's mentorship under Tony Stark and his foundational New York life.",
+        "connections": ["Peter Parker & Tony Stark bond"]
+      }
+    },
+    {
+      "id": "thor-ragnarok",
+      "slug": "thor-ragnarok",
+      "title": "Thor: Ragnarok",
+      "status": "released",
+      "releaseDate": "2017-11-03",
+      "releaseYear": 2017,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 17,
+      "storyOrder": 20,
+      "storyEra": "2017",
+      "runtimeMinutes": 130,
+      "director": "Taika Waititi",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt3501632",
+      "tmdbId": 284053,
+      "synopsis": "Imprisoned on the gladiatorial world of Sakaar without his hammer, Thor must ally with Hulk, Valkyrie, and Loki to save Asgard from Hela and prophecy.",
+      "keyCharacters": [
+        { "name": "Thor", "actor": "Chris Hemsworth" },
+        { "name": "Loki", "actor": "Tom Hiddleston" },
+        { "name": "Bruce Banner / Hulk", "actor": "Mark Ruffalo" },
+        { "name": "Valkyrie", "actor": "Tessa Thompson" },
+        { "name": "Hela", "actor": "Cate Blanchett" }
+      ],
+      "posterTheme": {
+        "primary": "#0f766e",
+        "secondary": "#facc15",
+        "accent": "#f43f5e",
+        "motif": "lightning"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Leads directly into Infinity War's opening and cements Thor and Loki's final Sacred Timeline reconciliation.",
+        "connections": ["Asgard's destruction", "Leads straight into Infinity War"]
+      }
+    },
+    {
+      "id": "black-panther",
+      "slug": "black-panther",
+      "title": "Black Panther",
+      "status": "released",
+      "releaseDate": "2018-02-16",
+      "releaseYear": 2018,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 18,
+      "storyOrder": 17,
+      "storyEra": "2016",
+      "runtimeMinutes": 134,
+      "director": "Ryan Coogler",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt1825683",
+      "tmdbId": 284054,
+      "synopsis": "Returning home to the hidden, technologically advanced nation of Wakanda, King T'Challa's rule is challenged by an outsider with a rightful claim to the throne.",
+      "keyCharacters": [
+        { "name": "T'Challa / Black Panther", "actor": "Chadwick Boseman" },
+        { "name": "Shuri", "actor": "Letitia Wright" },
+        { "name": "Okoye", "actor": "Danai Gurira" },
+        { "name": "M'Baku", "actor": "Winston Duke" },
+        { "name": "Erik Killmonger", "actor": "Michael B. Jordan" }
+      ],
+      "posterTheme": {
+        "primary": "#1e1b4b",
+        "secondary": "#a855f7",
+        "accent": "#f59e0b",
+        "motif": "panther"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Introduces Wakanda, Shuri, and M'Baku—key returning figures in Avengers: Doomsday.",
+        "connections": ["Wakanda, Shuri & M'Baku"]
+      }
+    },
+    {
+      "id": "avengers-infinity-war",
+      "slug": "avengers-infinity-war",
+      "title": "Avengers: Infinity War",
+      "status": "released",
+      "releaseDate": "2018-04-27",
+      "releaseYear": 2018,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 19,
+      "storyOrder": 22,
+      "storyEra": "2018",
+      "runtimeMinutes": 149,
+      "director": "Anthony & Joe Russo",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt4154756",
+      "tmdbId": 299536,
+      "synopsis": "The divided Avengers, Guardians, and Wakandans race across Earth and space to stop the warlord Thanos from assembling all six Infinity Stones.",
+      "keyCharacters": [
+        { "name": "Thanos", "actor": "Josh Brolin" },
+        { "name": "Tony Stark / Iron Man", "actor": "Robert Downey Jr." },
+        { "name": "Steve Rogers / Captain America", "actor": "Chris Evans" },
+        { "name": "Thor", "actor": "Chris Hemsworth" },
+        { "name": "Stephen Strange / Doctor Strange", "actor": "Benedict Cumberbatch" }
+      ],
+      "posterTheme": {
+        "primary": "#312e81",
+        "secondary": "#f59e0b",
+        "accent": "#a855f7",
+        "motif": "avengers"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 3,
+        "reason": "On Marvel's official Doomsday watchlist: showcases the Russo Brothers' blueprint for multi-faction crossover stakes and sets up the Blip that reshapes every Phase 4–6 storyline.",
+        "connections": ["Russo Brothers crossover template", "The Snap / Blip"]
+      }
+    },
+    {
+      "id": "ant-man-and-the-wasp",
+      "slug": "ant-man-and-the-wasp",
+      "title": "Ant-Man and the Wasp",
+      "status": "released",
+      "releaseDate": "2018-07-06",
+      "releaseYear": 2018,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 20,
+      "storyOrder": 21,
+      "storyEra": "2018",
+      "runtimeMinutes": 118,
+      "director": "Peyton Reed",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt5093026",
+      "tmdbId": 363088,
+      "synopsis": "Under house arrest, Scott Lang joins Hope van Dyne and Hank Pym on an urgent Quantum Realm rescue mission while crossing paths with the phased operative Ghost.",
+      "keyCharacters": [
+        { "name": "Scott Lang / Ant-Man", "actor": "Paul Rudd" },
+        { "name": "Hope van Dyne / Wasp", "actor": "Evangeline Lilly" },
+        { "name": "Ava Starr / Ghost", "actor": "Hannah John-Kamen" },
+        { "name": "Janet van Dyne", "actor": "Michelle Pfeiffer" }
+      ],
+      "posterTheme": {
+        "primary": "#164e63",
+        "secondary": "#ef4444",
+        "accent": "#eab308",
+        "motif": "quantum"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Introduces Ava Starr / Ghost (part of Thunderbolts* and Doomsday) and leaves Scott Lang trapped in the Quantum Realm just before Endgame.",
+        "connections": ["Ghost debut", "Quantum Realm bridge to Endgame"]
+      }
+    },
+    {
+      "id": "captain-marvel",
+      "slug": "captain-marvel",
+      "title": "Captain Marvel",
+      "status": "released",
+      "releaseDate": "2019-03-08",
+      "releaseYear": 2019,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 21,
+      "storyOrder": 2,
+      "storyEra": "1995",
+      "runtimeMinutes": 124,
+      "director": "Anna Boden & Ryan Fleck",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt4154664",
+      "tmdbId": 299537,
+      "synopsis": "In 1995, amnesiac Kree warrior Vers crash-lands on Earth and teams with young S.H.I.E.L.D. agent Nick Fury to uncover her true past as pilot Carol Danvers.",
+      "keyCharacters": [
+        { "name": "Carol Danvers / Captain Marvel", "actor": "Brie Larson" },
+        { "name": "Nick Fury", "actor": "Samuel L. Jackson" },
+        { "name": "Talos", "actor": "Ben Mendelsohn" },
+        { "name": "Maria Rambeau", "actor": "Lashana Lynch" }
+      ],
+      "posterTheme": {
+        "primary": "#1e3a8a",
+        "secondary": "#f59e0b",
+        "accent": "#ef4444",
+        "motif": "cosmos"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Introduces Carol Danvers and the Rambeau family, whose cosmic entanglement triggers a major multiversal rift in The Marvels.",
+        "connections": ["Carol Danvers & Monica Rambeau"]
+      }
+    },
+    {
+      "id": "avengers-endgame",
+      "slug": "avengers-endgame",
+      "title": "Avengers: Endgame",
+      "status": "released",
+      "releaseDate": "2019-04-26",
+      "releaseYear": 2019,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 22,
+      "storyOrder": 23,
+      "storyEra": "2018–2023",
+      "runtimeMinutes": 181,
+      "director": "Anthony & Joe Russo",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt4154796",
+      "tmdbId": 299534,
+      "synopsis": "Five years after the Snap, the surviving Avengers launch a desperate Quantum Time Heist to restore lost lives and confront Thanos one final time.",
+      "keyCharacters": [
+        { "name": "Tony Stark / Iron Man", "actor": "Robert Downey Jr." },
+        { "name": "Steve Rogers / Captain America", "actor": "Chris Evans" },
+        { "name": "Thor", "actor": "Chris Hemsworth" },
+        { "name": "Scott Lang / Ant-Man", "actor": "Paul Rudd" },
+        { "name": "Sam Wilson", "actor": "Anthony Mackie" }
+      ],
+      "posterTheme": {
+        "primary": "#1e1b4b",
+        "secondary": "#a855f7",
+        "accent": "#f59e0b",
+        "motif": "avengers"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 4,
+        "reason": "Named by Russo Brothers as one of the two essential pillars before Doomsday: Steve Rogers' time-branch ending, Tony Stark's sacrifice, Sam Wilson taking the shield, and the 2012 Loki escape that creates the multiverse conflict.",
+        "connections": ["Russo Brothers #1 essential", "Time Heist branches", "Steve Rogers & Tony Stark arcs"]
+      }
+    },
+    {
+      "id": "spider-man-far-from-home",
+      "slug": "spider-man-far-from-home",
+      "title": "Spider-Man: Far From Home",
+      "status": "released",
+      "releaseDate": "2019-07-02",
+      "releaseYear": 2019,
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "releaseOrder": 23,
+      "storyOrder": 25,
+      "storyEra": "Summer 2024",
+      "runtimeMinutes": 129,
+      "director": "Jon Watts",
+      "distributor": "Sony Pictures / Marvel Studios",
+      "imdbId": "tt6320628",
+      "tmdbId": 429617,
+      "synopsis": "Grieving Tony Stark during a European school trip, Peter Parker is recruited by Nick Fury and mysterious newcomer Mysterio to battle Elemental threats.",
+      "keyCharacters": [
+        { "name": "Peter Parker / Spider-Man", "actor": "Tom Holland" },
+        { "name": "Quentin Beck / Mysterio", "actor": "Jake Gyllenhaal" },
+        { "name": "MJ", "actor": "Zendaya" },
+        { "name": "Nick Fury", "actor": "Samuel L. Jackson" }
+      ],
+      "posterTheme": {
+        "primary": "#7f1d1d",
+        "secondary": "#10b981",
+        "accent": "#38bdf8",
+        "motif": "web"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Sets up the identity crisis that directly triggers Peter's multiversal spell in Spider-Man: No Way Home.",
+        "connections": ["Cliffhanger leading into No Way Home"]
+      }
+    },
+    {
+      "id": "black-widow",
+      "slug": "black-widow",
+      "title": "Black Widow",
+      "status": "released",
+      "releaseDate": "2021-07-09",
+      "releaseYear": 2021,
+      "phase": 4,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 24,
+      "storyOrder": 16,
+      "storyEra": "2016",
+      "runtimeMinutes": 134,
+      "director": "Cate Shortland",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt3480822",
+      "tmdbId": 497698,
+      "synopsis": "Between Civil War and Infinity War, Natasha Romanoff reunites with her estranged surrogate family—Yelena Belova and Red Guardian—to dismantle the Red Room program.",
+      "keyCharacters": [
+        { "name": "Natasha Romanoff / Black Widow", "actor": "Scarlett Johansson" },
+        { "name": "Yelena Belova", "actor": "Florence Pugh" },
+        { "name": "Alexei Shostakov / Red Guardian", "actor": "David Harbour" },
+        { "name": "Melina Vostokoff", "actor": "Rachel Weisz" }
+      ],
+      "posterTheme": {
+        "primary": "#18181b",
+        "secondary": "#dc2626",
+        "accent": "#e4e4e7",
+        "motif": "widow"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Introduces Yelena Belova and Red Guardian, core members of Thunderbolts* and the Avengers: Doomsday cast.",
+        "connections": ["Yelena Belova & Red Guardian debuts"]
+      }
+    },
+    {
+      "id": "shang-chi-and-the-legend-of-the-ten-rings",
+      "slug": "shang-chi-and-the-legend-of-the-ten-rings",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "status": "released",
+      "releaseDate": "2021-09-03",
+      "releaseYear": 2021,
+      "phase": 4,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 25,
+      "storyOrder": 24,
+      "storyEra": "2024",
+      "runtimeMinutes": 132,
+      "director": "Destin Daniel Cretton",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt9376612",
+      "tmdbId": 566525,
+      "synopsis": "Drawn back into the shadow of his immortal father Wenwu's Ten Rings organization, martial artist Shang-Chi confronts a mythic realm and inherits powerful cosmic relics.",
+      "keyCharacters": [
+        { "name": "Shang-Chi", "actor": "Simu Liu" },
+        { "name": "Katy", "actor": "Awkwafina" },
+        { "name": "Xu Wenwu", "actor": "Tony Leung" },
+        { "name": "Xialing", "actor": "Meng'er Zhang" },
+        { "name": "Wong", "actor": "Benedict Wong" }
+      ],
+      "posterTheme": {
+        "primary": "#7c2d12",
+        "secondary": "#f59e0b",
+        "accent": "#38bdf8",
+        "motif": "rings"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 5,
+        "reason": "Featured on Marvel's official Doomsday prep list: Shang-Chi returns in Doomsday, and the Ten Rings emit an unexplained multiversal/cosmic beacon linked to the Avengers.",
+        "connections": ["Shang-Chi confirmed for Doomsday", "Ten Rings cosmic beacon"]
+      }
+    },
+    {
+      "id": "eternals",
+      "slug": "eternals",
+      "title": "Eternals",
+      "status": "released",
+      "releaseDate": "2021-11-05",
+      "releaseYear": 2021,
+      "phase": 4,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 26,
+      "storyOrder": 26,
+      "storyEra": "2024",
+      "runtimeMinutes": 156,
+      "director": "Chloé Zhao",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt9032400",
+      "tmdbId": 524434,
+      "synopsis": "Immortal beings who secretly guided humanity for millennia reunite after the Blip to confront Deviants and a cataclysmic Celestial awakening inside Earth.",
+      "keyCharacters": [
+        { "name": "Sersi", "actor": "Gemma Chan" },
+        { "name": "Ikaris", "actor": "Richard Madden" },
+        { "name": "Thena", "actor": "Angelina Jolie" },
+        { "name": "Kingo", "actor": "Kumail Nanjiani" }
+      ],
+      "posterTheme": {
+        "primary": "#0c4a6e",
+        "secondary": "#eab308",
+        "accent": "#10b981",
+        "motif": "cosmos"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Leaves behind Tiamut Island in the Indian Ocean—the global geopolitical flashpoint for adamantium in Captain America: Brave New World.",
+        "connections": ["Tiamut Island & Adamantium origin"]
+      }
+    },
+    {
+      "id": "spider-man-no-way-home",
+      "slug": "spider-man-no-way-home",
+      "title": "Spider-Man: No Way Home",
+      "status": "released",
+      "releaseDate": "2021-12-17",
+      "releaseYear": 2021,
+      "phase": 4,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 27,
+      "storyOrder": 27,
+      "storyEra": "Late 2024",
+      "runtimeMinutes": 148,
+      "director": "Jon Watts",
+      "distributor": "Sony Pictures / Marvel Studios",
+      "imdbId": "tt10872600",
+      "tmdbId": 634649,
+      "synopsis": "When Peter Parker asks Doctor Strange to erase public knowledge of his secret identity, a fractured spell pulls villains and allies from parallel universes into Earth-616.",
+      "keyCharacters": [
+        { "name": "Peter Parker / Spider-Man", "actor": "Tom Holland" },
+        { "name": "Stephen Strange / Doctor Strange", "actor": "Benedict Cumberbatch" },
+        { "name": "MJ", "actor": "Zendaya" },
+        { "name": "Norman Osborn / Green Goblin", "actor": "Willem Dafoe" }
+      ],
+      "posterTheme": {
+        "primary": "#1e1b4b",
+        "secondary": "#ef4444",
+        "accent": "#22d3ee",
+        "motif": "web"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 6,
+        "reason": "On Marvel's official Doomsday watchlist: proves parallel cinematic universes can bleed into the Sacred Timeline when reality's borders fracture.",
+        "connections": ["Multiverse borders fracture", "Doctor Strange spell fallout"]
+      }
+    },
+    {
+      "id": "doctor-strange-in-the-multiverse-of-madness",
+      "slug": "doctor-strange-in-the-multiverse-of-madness",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "status": "released",
+      "releaseDate": "2022-05-06",
+      "releaseYear": 2022,
+      "phase": 4,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 28,
+      "storyOrder": 28,
+      "storyEra": "2025",
+      "runtimeMinutes": 126,
+      "director": "Sam Raimi",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt9419884",
+      "tmdbId": 453395,
+      "synopsis": "Protecting dimension-hopping teen America Chavez, Doctor Strange travels across alternate Earths—including Earth-838—while confronting the deadly cost of universe-destroying Incursions.",
+      "keyCharacters": [
+        { "name": "Stephen Strange / Doctor Strange", "actor": "Benedict Cumberbatch" },
+        { "name": "Wanda Maximoff / Scarlet Witch", "actor": "Elizabeth Olsen" },
+        { "name": "America Chavez", "actor": "Xochitl Gomez" },
+        { "name": "Wong", "actor": "Benedict Wong" }
+      ],
+      "posterTheme": {
+        "primary": "#064e3b",
+        "secondary": "#dc2626",
+        "accent": "#a3e635",
+        "motif": "arcane"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 7,
+        "reason": "On Marvel's official Doomsday watchlist: formally defines 'Incursions' (two universes colliding and destroying one or both) and previews Fantastic Four / X-Men multiverse counterparts.",
+        "connections": ["Defines Incursions", "Earth-838 Illuminati", "Clea's incursion warning"]
+      }
+    },
+    {
+      "id": "thor-love-and-thunder",
+      "slug": "thor-love-and-thunder",
+      "title": "Thor: Love and Thunder",
+      "status": "released",
+      "releaseDate": "2022-07-08",
+      "releaseYear": 2022,
+      "phase": 4,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 29,
+      "storyOrder": 29,
+      "storyEra": "2025",
+      "runtimeMinutes": 119,
+      "director": "Taika Waititi",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt10648342",
+      "tmdbId": 616037,
+      "synopsis": "Thor's search for inner peace is interrupted by Gorr the God Butcher, prompting him to reunite with Jane Foster—now wielding Mjolnir—and Valkyrie.",
+      "keyCharacters": [
+        { "name": "Thor", "actor": "Chris Hemsworth" },
+        { "name": "Jane Foster / Mighty Thor", "actor": "Natalie Portman" },
+        { "name": "Gorr", "actor": "Christian Bale" },
+        { "name": "Valkyrie", "actor": "Tessa Thompson" }
+      ],
+      "posterTheme": {
+        "primary": "#312e81",
+        "secondary": "#ec4899",
+        "accent": "#38bdf8",
+        "motif": "lightning"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Updates Thor's status quo as a cosmic protector raising Love ahead of his return in Avengers: Doomsday.",
+        "connections": ["Thor's Phase 4 status quo"]
+      }
+    },
+    {
+      "id": "black-panther-wakanda-forever",
+      "slug": "black-panther-wakanda-forever",
+      "title": "Black Panther: Wakanda Forever",
+      "status": "released",
+      "releaseDate": "2022-11-11",
+      "releaseYear": 2022,
+      "phase": 4,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 30,
+      "storyOrder": 30,
+      "storyEra": "2025",
+      "runtimeMinutes": 161,
+      "director": "Ryan Coogler",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt9114286",
+      "tmdbId": 505642,
+      "synopsis": "Mourning King T'Challa, Queen Ramonda, Shuri, and Wakanda face world powers coveting vibranium—and a hidden undersea nation led by the mutant king Namor.",
+      "keyCharacters": [
+        { "name": "Shuri / Black Panther", "actor": "Letitia Wright" },
+        { "name": "Namor", "actor": "Tenoch Huerta Mejía" },
+        { "name": "Okoye", "actor": "Danai Gurira" },
+        { "name": "M'Baku", "actor": "Winston Duke" },
+        { "name": "Riri Williams / Ironheart", "actor": "Dominique Thorne" }
+      ],
+      "posterTheme": {
+        "primary": "#042f2e",
+        "secondary": "#10b981",
+        "accent": "#f59e0b",
+        "motif": "panther"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 8,
+        "reason": "On Marvel's official Doomsday watchlist: crowns Shuri as Black Panther and introduces Namor, M'Baku, and Talokan—all confirmed in the Avengers: Doomsday cast.",
+        "connections": ["Shuri as Black Panther", "Namor & Talokan confirmed for Doomsday"]
+      }
+    },
+    {
+      "id": "ant-man-and-the-wasp-quantumania",
+      "slug": "ant-man-and-the-wasp-quantumania",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "status": "released",
+      "releaseDate": "2023-02-17",
+      "releaseYear": 2023,
+      "phase": 5,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 31,
+      "storyOrder": 31,
+      "storyEra": "2025",
+      "runtimeMinutes": 125,
+      "director": "Peyton Reed",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt10954900",
+      "tmdbId": 640146,
+      "synopsis": "Pulled deep into the Quantum Realm with his family, Scott Lang faces a banished multiversal conqueror while Cassie Lang steps into her own hero suit.",
+      "keyCharacters": [
+        { "name": "Scott Lang / Ant-Man", "actor": "Paul Rudd" },
+        { "name": "Hope van Dyne / Wasp", "actor": "Evangeline Lilly" },
+        { "name": "Cassie Lang", "actor": "Kathryn Newton" },
+        { "name": "Kang the Conqueror", "actor": "Jonathan Majors" }
+      ],
+      "posterTheme": {
+        "primary": "#4c1d95",
+        "secondary": "#a855f7",
+        "accent": "#38bdf8",
+        "motif": "quantum"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Establishes Scott and Cassie Lang's current dynamic (both in Doomsday) and explores Quantum Realm incursion mechanics.",
+        "connections": ["Scott & Cassie Lang", "Multiversal incursion warnings"]
+      }
+    },
+    {
+      "id": "guardians-of-the-galaxy-vol-3",
+      "slug": "guardians-of-the-galaxy-vol-3",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "status": "released",
+      "releaseDate": "2023-05-05",
+      "releaseYear": 2023,
+      "phase": 5,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 32,
+      "storyOrder": 32,
+      "storyEra": "2026",
+      "runtimeMinutes": 149,
+      "director": "James Gunn",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt6791350",
+      "tmdbId": 447365,
+      "synopsis": "Reeling from personal loss, Peter Quill rallies the Guardians on a perilous mission to save Rocket's life by confronting his cruel creator, the High Evolutionary.",
+      "keyCharacters": [
+        { "name": "Peter Quill / Star-Lord", "actor": "Chris Pratt" },
+        { "name": "Rocket", "actor": "Bradley Cooper" },
+        { "name": "Nebula", "actor": "Karen Gillan" },
+        { "name": "Adam Warlock", "actor": "Will Poulter" }
+      ],
+      "posterTheme": {
+        "primary": "#1e1b4b",
+        "secondary": "#f97316",
+        "accent": "#38bdf8",
+        "motif": "cosmos"
+      },
+      "doomsdayPath": {
+        "tier": "optional",
+        "reason": "Concludes the original Guardians trilogy and brings Peter Quill back to Earth.",
+        "connections": ["Star-Lord returns to Earth"]
+      }
+    },
+    {
+      "id": "the-marvels",
+      "slug": "the-marvels",
+      "title": "The Marvels",
+      "status": "released",
+      "releaseDate": "2023-11-10",
+      "releaseYear": 2023,
+      "phase": 5,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 33,
+      "storyOrder": 33,
+      "storyEra": "2026",
+      "runtimeMinutes": 105,
+      "director": "Nia DaCosta",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt10676048",
+      "tmdbId": 609681,
+      "synopsis": "When an anomaly entangles the light-based powers of Carol Danvers, Monica Rambeau, and Kamala Khan, they swap places with every use while racing to stop a Kree tear in spacetime.",
+      "keyCharacters": [
+        { "name": "Carol Danvers / Captain Marvel", "actor": "Brie Larson" },
+        { "name": "Monica Rambeau", "actor": "Teyonah Parris" },
+        { "name": "Kamala Khan / Ms. Marvel", "actor": "Iman Vellani" },
+        { "name": "Nick Fury", "actor": "Samuel L. Jackson" }
+      ],
+      "posterTheme": {
+        "primary": "#172554",
+        "secondary": "#eab308",
+        "accent": "#ec4899",
+        "motif": "cosmos"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "Its mid-credits scene strands Monica Rambeau in an alternate universe featuring Kelsey Grammer's Beast and X-Men—directly bridging into Avengers: Doomsday.",
+        "connections": ["X-Men universe bridge", "Spacetime incursion tear"]
+      }
+    },
+    {
+      "id": "deadpool-and-wolverine",
+      "slug": "deadpool-and-wolverine",
+      "title": "Deadpool & Wolverine",
+      "status": "released",
+      "releaseDate": "2024-07-26",
+      "releaseYear": 2024,
+      "phase": 5,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 34,
+      "storyOrder": 34,
+      "storyEra": "2024–2026 (Multiverse / TVA)",
+      "runtimeMinutes": 128,
+      "director": "Shawn Levy",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt6263850",
+      "tmdbId": 533535,
+      "synopsis": "Pulled out of retirement by the Time Variance Authority, Wade Wilson teams with a reluctant Wolverine variant to save his dying universe from erasure in the Void.",
+      "keyCharacters": [
+        { "name": "Wade Wilson / Deadpool", "actor": "Ryan Reynolds" },
+        { "name": "Logan / Wolverine", "actor": "Hugh Jackman" },
+        { "name": "Cassandra Nova", "actor": "Emma Corrin" },
+        { "name": "Remy LeBeau / Gambit", "actor": "Channing Tatum" }
+      ],
+      "posterTheme": {
+        "primary": "#7f1d1d",
+        "secondary": "#eab308",
+        "accent": "#a3e635",
+        "motif": "void"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 9,
+        "reason": "On Marvel's official Doomsday watchlist: brings the TVA, 'Anchor Beings', Earth-10005, and Channing Tatum's Gambit into active MCU multiverse continuity.",
+        "connections": ["TVA & Anchor Beings", "Gambit (Channing Tatum) in Doomsday", "Fox X-Men integration"]
+      }
+    },
+    {
+      "id": "captain-america-brave-new-world",
+      "slug": "captain-america-brave-new-world",
+      "title": "Captain America: Brave New World",
+      "status": "released",
+      "releaseDate": "2025-02-14",
+      "releaseYear": 2025,
+      "phase": 5,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 35,
+      "storyOrder": 35,
+      "storyEra": "2026",
+      "runtimeMinutes": 118,
+      "director": "Julius Onah",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt14513804",
+      "tmdbId": 822119,
+      "synopsis": "Newly embraced as Captain America, Sam Wilson lands in the middle of an international crisis involving President Thaddeus Ross, adamantium diplomacy, and a hidden mastermind.",
+      "keyCharacters": [
+        { "name": "Sam Wilson / Captain America", "actor": "Anthony Mackie" },
+        { "name": "Joaquin Torres / Falcon", "actor": "Danny Ramirez" },
+        { "name": "Thaddeus Ross / Red Hulk", "actor": "Harrison Ford" },
+        { "name": "Isaiah Bradley", "actor": "Carl Lumbly" }
+      ],
+      "posterTheme": {
+        "primary": "#0f172a",
+        "secondary": "#dc2626",
+        "accent": "#38bdf8",
+        "motif": "shield"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 10,
+        "reason": "On Marvel's official Doomsday watchlist: puts Sam Wilson in charge of rebuilding the Avengers while a post-credits warning hints at colliding other-world threats.",
+        "connections": ["Sam Wilson & Joaquin Torres", "Rebuilding the Avengers", "Other-world threat warning"]
+      }
+    },
+    {
+      "id": "thunderbolts",
+      "slug": "thunderbolts",
+      "title": "Thunderbolts*",
+      "status": "released",
+      "releaseDate": "2025-05-02",
+      "releaseYear": 2025,
+      "phase": 5,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 36,
+      "storyOrder": 36,
+      "storyEra": "2026–2027",
+      "runtimeMinutes": 127,
+      "director": "Jake Schreier",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt20969586",
+      "tmdbId": 986056,
+      "synopsis": "Caught in a deadly trap by Valentina Allegra de Fontaine, a fractured crew of disillusioned antiheroes must work together around an unpredictable superhuman named Bob.",
+      "keyCharacters": [
+        { "name": "Yelena Belova", "actor": "Florence Pugh" },
+        { "name": "Bucky Barnes", "actor": "Sebastian Stan" },
+        { "name": "Bob Reynolds / Sentry", "actor": "Lewis Pullman" },
+        { "name": "John Walker / U.S. Agent", "actor": "Wyatt Russell" },
+        { "name": "Alexei Shostakov / Red Guardian", "actor": "David Harbour" },
+        { "name": "Ava Starr / Ghost", "actor": "Hannah John-Kamen" }
+      ],
+      "posterTheme": {
+        "primary": "#09090b",
+        "secondary": "#a3e635",
+        "accent": "#f59e0b",
+        "motif": "asterisk"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 11,
+        "reason": "On Marvel's official Doomsday watchlist: closes Phase 5 by assembling the New Avengers / Thunderbolts lineup (all returning in Doomsday) and directly teasing the arrival of an interdimensional ship.",
+        "connections": ["Full Thunderbolts* / New Avengers roster", "Direct Doomsday setup"]
+      }
+    },
+    {
+      "id": "the-fantastic-four-first-steps",
+      "slug": "the-fantastic-four-first-steps",
+      "title": "The Fantastic Four: First Steps",
+      "status": "released",
+      "releaseDate": "2025-07-25",
+      "releaseYear": 2025,
+      "phase": 6,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 37,
+      "storyOrder": 37,
+      "storyEra": "1960s (Alternate Earth) → Phase 6",
+      "runtimeMinutes": 114,
+      "director": "Matt Shakman",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt10676052",
+      "tmdbId": 617126,
+      "synopsis": "In a vibrant retro-futuristic 1960s world, Marvel's First Family—Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm—defends their Earth from the cosmic devourer Galactus.",
+      "keyCharacters": [
+        { "name": "Reed Richards / Mister Fantastic", "actor": "Pedro Pascal" },
+        { "name": "Sue Storm / Invisible Woman", "actor": "Vanessa Kirby" },
+        { "name": "Johnny Storm / Human Torch", "actor": "Joseph Quinn" },
+        { "name": "Ben Grimm / The Thing", "actor": "Ebon Moss-Bachrach" },
+        { "name": "Galactus", "actor": "Ralph Ineson" }
+      ],
+      "posterTheme": {
+        "primary": "#0369a1",
+        "secondary": "#38bdf8",
+        "accent": "#f8fafc",
+        "motif": "four"
+      },
+      "doomsdayPath": {
+        "tier": "essential",
+        "stepOrder": 12,
+        "reason": "On Marvel's official Doomsday watchlist: introduces the Fantastic Four—central protagonists of Avengers: Doomsday—and directly sets up Doctor Doom's arrival.",
+        "connections": ["Fantastic Four main cast", "Doctor Doom introduction thread"]
+      }
+    },
+    {
+      "id": "spider-man-brand-new-day",
+      "slug": "spider-man-brand-new-day",
+      "title": "Spider-Man: Brand New Day",
+      "status": "released",
+      "releaseDate": "2026-07-31",
+      "releaseYear": 2026,
+      "phase": 6,
+      "saga": "The Multiverse Saga",
+      "releaseOrder": 38,
+      "storyOrder": 38,
+      "storyEra": "2026–2027",
+      "runtimeMinutes": 145,
+      "director": "Destin Daniel Cretton",
+      "distributor": "Sony Pictures / Marvel Studios",
+      "imdbId": "tt22084616",
+      "tmdbId": 969681,
+      "synopsis": "Living anonymously in a world that forgot his name, Peter Parker balances college life and street-level heroism alongside unexpected allies when a new telepathic threat emerges in New York.",
+      "keyCharacters": [
+        { "name": "Peter Parker / Spider-Man", "actor": "Tom Holland" },
+        { "name": "MJ", "actor": "Zendaya" },
+        { "name": "Bruce Banner / Hulk", "actor": "Mark Ruffalo" },
+        { "name": "Frank Castle / Punisher", "actor": "Jon Bernthal" }
+      ],
+      "posterTheme": {
+        "primary": "#991b1b",
+        "secondary": "#1d4ed8",
+        "accent": "#a3e635",
+        "motif": "web"
+      },
+      "doomsdayPath": {
+        "tier": "recommended",
+        "reason": "The latest theatrical MCU film before Doomsday; its December 2026 extended cut includes a post-credits scene connecting straight into Avengers: Doomsday.",
+        "connections": ["Latest Phase 6 MCU entry", "Extended cut Doomsday post-credits link"]
+      }
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "avengers-doomsday",
+      "slug": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "status": "upcoming",
+      "releaseDate": "2026-12-18",
+      "releaseYear": 2026,
+      "phase": 6,
+      "saga": "The Multiverse Saga",
+      "director": "Anthony & Joe Russo",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt21357150",
+      "tmdbId": 1003596,
+      "synopsis": "As multiversal incursions accelerate, the Avengers, the New Avengers, Wakanda, the Fantastic Four, and the X-Men must confront Victor Von Doom—Doctor Doom.",
+      "keyCharacters": [
+        { "name": "Victor Von Doom / Doctor Doom", "actor": "Robert Downey Jr." },
+        { "name": "Steve Rogers", "actor": "Chris Evans" },
+        { "name": "Reed Richards / Mister Fantastic", "actor": "Pedro Pascal" },
+        { "name": "Sam Wilson / Captain America", "actor": "Anthony Mackie" },
+        { "name": "Yelena Belova", "actor": "Florence Pugh" },
+        { "name": "Charles Xavier / Professor X", "actor": "Patrick Stewart" }
+      ],
+      "posterTheme": {
+        "primary": "#022c22",
+        "secondary": "#10b981",
+        "accent": "#a3e635",
+        "motif": "doom"
+      }
+    },
+    {
+      "id": "avengers-secret-wars",
+      "slug": "avengers-secret-wars",
+      "title": "Avengers: Secret Wars",
+      "status": "upcoming",
+      "releaseDate": "2027-12-17",
+      "releaseYear": 2027,
+      "phase": 6,
+      "saga": "The Multiverse Saga",
+      "director": "Anthony & Joe Russo",
+      "distributor": "Marvel Studios / Disney",
+      "imdbId": "tt21361444",
+      "tmdbId": 1003598,
+      "synopsis": "The grand culmination of the Multiverse Saga directed by the Russo Brothers, concluding the story begun in Avengers: Doomsday.",
+      "keyCharacters": [
+        { "name": "Victor Von Doom / Doctor Doom", "actor": "Robert Downey Jr." },
+        { "name": "Reed Richards / Mister Fantastic", "actor": "Pedro Pascal" },
+        { "name": "Sue Storm / Invisible Woman", "actor": "Vanessa Kirby" }
+      ],
+      "posterTheme": {
+        "primary": "#042f2e",
+        "secondary": "#34d399",
+        "accent": "#fbbf24",
+        "motif": "cosmos"
+      }
+    }
+  ]
+}
